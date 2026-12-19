@@ -1,0 +1,6 @@
+[submodule "textbook"]
+	path = textbook
+	url = https://github.com/dmccreary/microsims.git
+[submodule "upstream-avatar"]
+	path = upstream-avatar
+	url = https://github.com/yaniv256/bounce-avatar.git

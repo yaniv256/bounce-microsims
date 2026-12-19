@@ -1,0 +1,32 @@
+aside{position:fixed;bottom:12px;right:12px;width:min(300px,92vw);max-width:96vw;max-height:94dvh;min-width:215px;resize:both;overflow:auto;padding:12px;box-sizing:border-box;background:#fffef9;color:#132e49;border:1px solid #c9dee2;border-radius:20px;box-shadow:0 6px 24px #142d4822;font:14px system-ui}
+aside header,aside footer,aside form{display:flex;align-items:center;gap:6px;justify-content:space-between}
+aside b{flex:1;cursor:move;touch-action:none}
+aside iframe{width:38%;aspect-ratio:1;float:left;border:0}
+aside iframe[hidden]{display:none}
+@media(prefers-reduced-motion:reduce){aside iframe{display:none}}
+aside p{line-height:1.45;padding:10px;background:#eef6fc;border-radius:14px;min-height:66px}
+aside form{clear:both}
+aside form input{width:0;flex:1;border:1px solid #abc;border-radius:8px;padding:8px}
+aside button,aside select{background:#154d68;color:white;border:0;border-radius:9px;padding:7px 10px;cursor:pointer}
+aside footer{margin-top:10px;flex-wrap:wrap;font-size:12px}
+aside select{max-width:70%}
+aside button,aside select,aside input{font:inherit;min-height:34px;box-sizing:border-box}
+aside #lab-link{width:100%;margin-bottom:10px}
+aside button:focus-visible,aside input:focus-visible,aside select:focus-visible{outline:3px solid #b84a14;outline-offset:2px}
+aside footer label{display:flex;align-items:center;gap:3px;min-height:34px}
+aside footer input[type=checkbox]{min-height:0}
+aside footer label,aside button,aside select{min-height:40px;min-width:40px}
+#measurement:not(:empty){display:block;clear:both;margin:6px 0;color:#125b54;font-weight:600}
+@media(min-width:701px){
+  body:has(aside.in-lab:not(.floating) section:not([hidden])) #book{width:calc(100% - var(--tutor-width,300px) - 24px)}
+  aside.in-lab:not(.floating){max-width:42vw;top:12px;bottom:auto}
+}
+@media(max-width:700px){
+  body:has(aside:not(.floating) section:not([hidden])) #book{height:calc(100dvh - var(--tutor-height,300px))!important}
+  aside:not(.floating):has(section:not([hidden])){width:100%;max-width:100%;bottom:0;right:0;border-radius:16px 16px 0 0;max-height:48dvh}
+  aside p{margin:6px 0;min-height:54px}
+  aside iframe{max-width:84px}
+  aside form input{font-size:16px}
+  aside footer{font-size:14px}
+}
+aside:has(section[hidden]){height:auto!important;width:130px!important;min-width:0;resize:none}

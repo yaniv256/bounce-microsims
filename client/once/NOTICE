@@ -1,0 +1,18 @@
+Once.js
+Copyright 2026 Yaniv Ben-Ami
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Bundled media (generated or captured by the project; no third-party media files are included):
+- homepage/chart-turbo.wav, tests/fixtures/bounce-t1/t1.wav: speech synthesized with
+  Chatterbox Turbo (Resemble AI, MIT License). Chatterbox embeds an imperceptible
+  Perth watermark in its output.
+- experiments/recital/s1bow.jpg, experiments/recital/s1up.jpg,
+  experiments/recital/s2before.jpg, experiments/recital/s2chin.jpg: rendered frames
+  of the animated "Poet" portrait avatar used by the recital experiments.
+
+Poems quoted in experiments/recital ("Invictus", W. E. Henley; "I'm Nobody! Who are you?",
+Emily Dickinson) are in the public domain.
+
+Model weights are not distributed. Running the voice and agent experiments downloads
+third-party models (e.g. Chatterbox Turbo, WhisperX, Qwen) under their own licenses.
